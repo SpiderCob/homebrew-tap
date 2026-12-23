@@ -1,6 +1,3 @@
----
-last_used: 2026-12-23
----
 # SpiderCob Code Review Template
 
 Shared baseline for `REVIEW.md` across SpiderCob repositories and for reviewing bot-authored PRs before merge.
